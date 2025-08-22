@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Products — Aab en Gwadar</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">💧 Aab en Gwadar</a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="products.html" class="active">Products</a>
+      <a href="cart.html" class="cart-link">Cart <span id="cart-count" class="badge">0</span></a>
+    </nav>
+  </header>
+
+  <section class="container">
+    <h1 class="section-title">Our Products</h1>
+
+    <div class="grid-2">
+      <div class="card product">
+        <img src="https://rswater.ae/wp-content/uploads/2024/06/p8.jpg" alt="500ml Bottle"/>
+        <div class="product-body">
+          <h3>500ml Bottle</h3>
+          <p class="muted">Handy & light — ideal for travel and school.</p>
+          <p class="price">PKR <span>40</span></p>
+          <div class="qty-row">
+            <input type="number" min="1" value="1" class="qty-input"/>
+            <button class="btn" onclick="addToCartUI('w500', this)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="card product">
+        <img src="https://rswater.ae/wp-content/uploads/2024/06/p111.jpg" alt="1.5L Bottle"/>
+        <div class="product-body">
+          <h3>1.5L Bottle</h3>
+          <p class="muted">Family size — great for homes and offices.</p>
+          <p class="price">PKR <span>90</span></p>
+          <div class="qty-row">
+            <input type="number" min="1" value="1" class="qty-input"/>
+            <button class="btn" onclick="addToCartUI('w1500', this)">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="center mt-24">
+      <a href="cart.html" class="btn">Go to Cart</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2025 Aab en Gwadar — Pure Water from Gwadar</p>
+      <p>📞 0335-3345069 • ✉️ akbaloch0000@gmail.com</p>
+    </div>
+  </footer>
+</body>
+</html>

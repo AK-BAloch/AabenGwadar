@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Cart — Aab en Gwadar</title>
+  <link rel="stylesheet" href="style.css"/>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">💧 Aab en Gwadar</a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html" class="active cart-link">Cart <span id="cart-count" class="badge">0</span></a>
+    </nav>
+  </header>
+
+  <section class="container">
+    <h1 class="section-title">Your Cart</h1>
+
+    <div id="cart-container" class="card table-card">
+      <div class="table-responsive">
+        <table class="table" id="cart-table">
+          <thead>
+            <tr>
+              <th>Product</th>
+              <th>Price (PKR)</th>
+              <th>Qty</th>
+              <th>Subtotal (PKR)</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="cart-body"></tbody>
+        </table>
+      </div>
+      <div class="cart-summary">
+        <div class="summary-line"><span>Items:</span><span id="sum-items">0</span></div>
+        <div class="summary-line"><span>Total:</span><strong id="sum-total">0</strong></div>
+        <div class="summary-actions">
+          <a href="products.html" class="btn btn-outline">Continue Shopping</a>
+          <a href="checkout.html" class="btn" id="checkout-btn">Checkout</a>
+        </div>
+      </div>
+    </div>
+
+    <div id="empty-state" class="center muted" style="display:none;">
+      <p>Your cart is empty.</p>
+      <a class="btn mt-12" href="products.html">Shop Products</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2025 Aab en Gwadar — Pure Water from Gwadar</p>
+      <p>📞 0335-3345069 • ✉️ akbaloch0000@gmail.com</p>
+    </div>
+  </footer>
+</body>
+</html>
